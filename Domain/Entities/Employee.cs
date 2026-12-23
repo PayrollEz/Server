@@ -1,7 +1,3 @@
-using System;
-using System.Data.SqlTypes;
-using Utils.Validators;
-
 public class Employee {
     public Guid Id {get; private set;}
     public string FirstName {get; private set;}
@@ -35,6 +31,7 @@ public class Employee {
     public void Update(string firstName, string lastName, string email, string phone, string gender, string city, string street, int age, DateOnly birthDate)
     {
         Validate(firstName, lastName, email, phone, gender, city, street, age, birthDate);
+        
         FirstName = firstName;
         LastName = lastName;
         Email = email;
@@ -57,6 +54,6 @@ public class Employee {
         Validators.ValidateString(city, 3, 50);
         Validators.ValidateString(street, 3, 150);
         Validators.ValidateInt(age, 18, 60);
-        Validators.ValidateDate(birthDate);
+        Validators.ValidateDateOnly(birthDate);
     }
 }
