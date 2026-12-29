@@ -6,7 +6,7 @@ public class Employee {
     public string Phone {get; private set;}
     public string Gender {get; private set;}
     public string City {get; private set;}
-    public string  Street {get; private set;}
+    public string Street {get; private set;}
     public int Age {get; private set;}
     public DateOnly BirthDate {get; private set;}
 
